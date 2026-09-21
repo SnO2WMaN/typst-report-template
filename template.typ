@@ -1,4 +1,4 @@
-#import "@preview/ctheorems:1.1.3": *
+#import "@preview/ctheorems:2.0.0": *
 #import "@preview/codelst:2.0.2": sourcecode
 #import "@preview/equate:0.3.3": equate
 
